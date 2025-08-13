@@ -1,0 +1,20 @@
+{
+  "length": {
+    "display_name": "長さ",
+    "units": {
+      "m":   {"name": "m",   "to_base": "x",        "from_base": "x"},
+      "cm":  {"name": "cm",  "to_base": "x / 100",  "from_base": "x * 100"},
+      "mm":  {"name": "mm",  "to_base": "x / 1000", "from_base": "x * 1000"},
+      "km":  {"name": "km",  "to_base": "x * 1000", "from_base": "x / 1000"}
+    }
+  },
+  "rf_power": {
+    "display_name": "電波強度",
+    "units": {
+      "dBm": {"name": "dBm", "to_base": "10 ** (x / 10)",         "from_base": "10 * math.log10(x)"},
+      "mW":  {"name": "mW",  "to_base": "x",                      "from_base": "x"},
+      "W":   {"name": "W",   "to_base": "x * 1000",               "from_base": "x / 1000"},
+      "dBW": {"name": "dBW", "to_base": "10 ** (x / 10) * 1000",  "from_base": "10 * math.log10(x / 1000)"}
+    }
+  }
+}
